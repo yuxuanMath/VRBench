@@ -1,0 +1,426 @@
+{
+  "X02": [
+    {
+      "label": "Kiwi",
+      "position": [
+        1.54585,
+        -0.60683,
+        1.37418
+      ]
+    },
+    {
+      "label": "Fridge drawer",
+      "position": [
+        1.40914,
+        -0.87856,
+        0.48437
+      ]
+    }
+  ],
+  "X03": [
+    {
+      "label": "Microwave start button",
+      "position": [
+        1.67381,
+        -0.93079,
+        1.17149
+      ]
+    }
+  ],
+  "X06": [
+    {
+      "label": "Mug",
+      "position": [
+        1.39883,
+        -0.50337,
+        1.03008
+      ]
+    },
+    {
+      "label": "Counter",
+      "position": [
+        0.24892,
+        -0.32628,
+        0.905
+      ]
+    }
+  ],
+  "X08": [
+    {
+      "label": "Ladle",
+      "position": [
+        2.9276,
+        -3.33737,
+        0.94943
+      ]
+    },
+    {
+      "label": "Drawer",
+      "position": [
+        2.786,
+        -3.62806,
+        0.854
+      ]
+    }
+  ],
+  "X09": [
+    {
+      "label": "Cake",
+      "position": [
+        0.4477,
+        -2.7174,
+        0.94647
+      ]
+    },
+    {
+      "label": "Mixer bowl",
+      "position": [
+        0.50289,
+        -2.5238,
+        1.19235
+      ]
+    }
+  ],
+  "X10": [
+    {
+      "label": "Baguette",
+      "position": [
+        3.89577,
+        -0.81848,
+        0.93887
+      ]
+    },
+    {
+      "label": "Toaster oven rack",
+      "position": [
+        3.41131,
+        -0.83827,
+        1.19994
+      ]
+    }
+  ],
+  "X11": [
+    {
+      "label": "Squash",
+      "position": [
+        2.67905,
+        -0.25812,
+        0.72325
+      ]
+    },
+    {
+      "label": "Plate",
+      "position": [
+        2.06442,
+        -0.36931,
+        0.9303
+      ]
+    }
+  ],
+  "X14": [
+    {
+      "label": "Toaster oven rack",
+      "position": [
+        5.62117,
+        -0.96517,
+        1.04605
+      ]
+    }
+  ],
+  "X17": [
+    {
+      "label": "Microwave door handle",
+      "position": [
+        1.84005,
+        -0.99465,
+        1.60075
+      ]
+    }
+  ],
+  "X21": [
+    {
+      "label": "Sink spout",
+      "position": [
+        3.5785,
+        -1.43292,
+        1.23978
+      ]
+    }
+  ],
+  "X04": [
+    {
+      "label": "Cup",
+      "position": [
+        2.7873,
+        -2.45643,
+        0.97747
+      ]
+    },
+    {
+      "label": "Bowl",
+      "position": [
+        2.96244,
+        -2.39673,
+        0.94836
+      ]
+    },
+    {
+      "label": "Dishwasher rack",
+      "position": [
+        2.91418,
+        -2.52299,
+        0.34116
+      ]
+    },
+    {
+      "label": "Door handle",
+      "position": [
+        2.91687,
+        -1.92458,
+        0.56505
+      ]
+    }
+  ],
+  "X05": [
+    {
+      "label": "Left drawer handle",
+      "position": [
+        1.86947,
+        -3.82,
+        0.785
+      ]
+    },
+    {
+      "label": "Small measuring cup",
+      "position": [
+        2.26253,
+        -3.91122,
+        0.76522
+      ]
+    },
+    {
+      "label": "Counter",
+      "position": [
+        2.585,
+        -2.1465,
+        0.905
+      ]
+    }
+  ],
+  "X07": [
+    {
+      "label": "Tomato",
+      "position": [
+        2.79323,
+        -0.46511,
+        0.94973
+      ]
+    },
+    {
+      "label": "Lime",
+      "position": [
+        2.79863,
+        -0.55872,
+        0.95505
+      ]
+    },
+    {
+      "label": "Cutting board 1",
+      "position": [
+        3.08668,
+        -0.5208,
+        0.93257
+      ]
+    },
+    {
+      "label": "Cutting board 2",
+      "position": [
+        2.62795,
+        -0.46325,
+        0.92356
+      ]
+    }
+  ],
+  "X12": [
+    {
+      "label": "Bread",
+      "position": [
+        0.40634,
+        -0.22076,
+        1.49927
+      ]
+    },
+    {
+      "label": "Cutting board",
+      "position": [
+        0.44624,
+        -0.43737,
+        0.9284
+      ]
+    },
+    {
+      "label": "Jam",
+      "position": [
+        0.33735,
+        -0.25742,
+        1.48872
+      ]
+    },
+    {
+      "label": "Counter",
+      "position": [
+        0.254,
+        -0.325,
+        0.905
+      ]
+    },
+    {
+      "label": "Cabinet door handle",
+      "position": [
+        0.07194,
+        -1.08624,
+        1.5382
+      ]
+    }
+  ],
+  "X15": [
+    {
+      "label": "Bowl 1",
+      "position": [
+        2.40056,
+        -2.09384,
+        0.97676
+      ]
+    },
+    {
+      "label": "Bowl 2",
+      "position": [
+        2.45929,
+        -1.81772,
+        0.97676
+      ]
+    },
+    {
+      "label": "Sink basin",
+      "position": [
+        3.02681,
+        -2.00427,
+        0.80064
+      ]
+    }
+  ],
+  "X16": [
+    {
+      "label": "Pan handle",
+      "position": [
+        2.44609,
+        -0.43857,
+        0.9814
+      ]
+    },
+    {
+      "label": "Corn",
+      "position": [
+        2.39985,
+        -0.22823,
+        0.98935
+      ]
+    }
+  ],
+  "X18": [
+    {
+      "label": "Kettle lid",
+      "position": [
+        1.15782,
+        -0.50513,
+        1.22472
+      ]
+    },
+    {
+      "label": "Power switch",
+      "position": [
+        1.17265,
+        -0.5197,
+        0.97976
+      ]
+    }
+  ],
+  "X20": [
+    {
+      "label": "Kiwi",
+      "position": [
+        0.47715,
+        -3.83041,
+        0.94142
+      ]
+    },
+    {
+      "label": "Reamer",
+      "position": [
+        0.45275,
+        -3.7037,
+        0.97768
+      ]
+    }
+  ],
+  "X25": [
+    {
+      "label": "Bread",
+      "position": [
+        6.33864,
+        -1.43591,
+        0.96428
+      ]
+    },
+    {
+      "label": "Cheese",
+      "position": [
+        6.27091,
+        -1.36847,
+        0.94259
+      ]
+    },
+    {
+      "label": "Cutting board",
+      "position": [
+        6.30186,
+        -1.64859,
+        0.92988
+      ]
+    }
+  ],
+  "X26": [
+    {
+      "label": "Cucumber",
+      "position": [
+        2.37592,
+        -2.86975,
+        0.93904
+      ]
+    },
+    {
+      "label": "Carrot",
+      "position": [
+        2.5303,
+        -3.48557,
+        0.94017
+      ]
+    },
+    {
+      "label": "Bowl",
+      "position": [
+        2.21255,
+        -3.49984,
+        0.97258
+      ]
+    },
+    {
+      "label": "Tray",
+      "position": [
+        2.41262,
+        -3.24097,
+        0.95216
+      ]
+    }
+  ]
+}

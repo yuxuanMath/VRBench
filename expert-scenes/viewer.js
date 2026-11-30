@@ -1,3 +1,4 @@
+import {targetMarks} from './target-marks.js';
 const viewport = document.querySelector('#viewport');
 const status = document.querySelector('#status');
 async function load() {
@@ -14,7 +15,8 @@ async function load() {
   const camera = new THREE.PerspectiveCamera(40,1,.005,50);
   camera.up.set(0,0,1);
   const controls = new THREE.OrbitControls(camera,renderer.domElement);
-  const draw = () => renderer.render(scene,camera);
+  let updateTargets = () => {};
+  const draw = () => { renderer.render(scene,camera); updateTargets(); };
   scene.add(new THREE.HemisphereLight(0xffffff,0x8090a4,1.5));
   const sun = new THREE.DirectionalLight(0xffffff,1.3);
   sun.position.set(3,-4,6);scene.add(sun);
@@ -111,5 +113,6 @@ async function load() {
   });
   frame.disabled=false;opacity.disabled=false;showFrame();
   reset();status.hidden=true;
+  targetMarks(task, viewport, camera, draw).then(update => { updateTargets = update; draw(); }).catch(console.error);
 }
 load().catch(err=>{console.error(err);status.textContent='3D view unavailable. Check WebGL support and reload.';});
