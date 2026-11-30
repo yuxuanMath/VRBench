@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700&family=Inter+Tight:wght@500;600;650;700&display=swap" rel="stylesheet" />
   <script type="module" crossorigin src="/VRBench/assets/index-0a68fd8eec01.js"></script>
   <link rel="stylesheet" crossorigin href="/VRBench/assets/index-BgTPQyR0.css">
+  <link rel="stylesheet" href="/VRBench/evaluation-cost.css" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -20,7 +21,7 @@
   <div class="explore">
     <button class="pill outline" id="explore-button" aria-expanded="false" aria-controls="explore-menu">Explore <span aria-hidden="true">⌄</span></button>
     <div class="explore-menu" id="explore-menu" hidden>
-      <a href="#leaderboard">Leaderboard</a><a href="#tasks">Explore the tasks</a><a href="#how-it-works">How it works</a><a href="#measure">What we measure</a><a href="#questions">Questions</a>
+      <a href="#leaderboard">Leaderboard</a><a href="#evaluation-cost">Evaluation cost</a><a href="#tasks">Explore the tasks</a><a href="#how-it-works">How it works</a><a href="#measure">What we measure</a><a href="#questions">Questions</a>
     </div>
   </div>
   <a class="pill solid" href="https://github.com/polyadic-research/VRbench" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -61,6 +62,41 @@
       </div>
 
 
+    </div>
+  </section>
+
+  <section class="section" id="evaluation-cost" aria-labelledby="cost-title">
+    <div class="wrap cost-wrap">
+      <p class="eyebrow">Evaluation cost</p>
+      <h2 id="cost-title">What does one task cost?</h2>
+      <p class="cost-sample">GPT-6.1 Sol at medium reasoning effort, averaged over the same 10 atomic and 10 composite tasks.</p>
+      <div class="cost-grid">
+        <article class="cost-metric runtime">
+          <h3>Runtime</h3>
+          <p class="cost-reduction">89.6%<span>less time</span></p>
+          <div class="cost-series">
+            <span>Offline</span><span class="track" aria-hidden="true" style="--share: 10.3571%"></span><span class="cost-value">1.74 min</span>
+            <span>Closed-loop</span><span class="track" aria-hidden="true"></span><span class="cost-value">16.80 min</span>
+          </div>
+        </article>
+        <article class="cost-metric api">
+          <h3>API cost</h3>
+          <p class="cost-reduction">98.1%<span>lower cost</span></p>
+          <div class="cost-series">
+            <span>Offline</span><span class="track" aria-hidden="true" style="--share: 1.8622%"></span><span class="cost-value">$0.056</span>
+            <span>Closed-loop</span><span class="track" aria-hidden="true"></span><span class="cost-value">$3.02</span>
+          </div>
+        </article>
+        <article class="cost-metric tokens">
+          <h3>Token use</h3>
+          <p class="cost-reduction">97.3%<span>fewer tokens</span></p>
+          <div class="cost-series">
+            <span>Offline</span><span class="track" aria-hidden="true" style="--share: 2.7270%"></span><span class="cost-value">11,420</span>
+            <span>Closed-loop</span><span class="track" aria-hidden="true"></span><span class="cost-value">418,774</span>
+          </div>
+        </article>
+      </div>
+      <p class="cost-method">Runtime was measured on an Apple M5 MacBook Air. API costs use OpenAI’s standard token prices. Token counts include uncached input and generated output.</p>
     </div>
   </section>
 
